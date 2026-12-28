@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/neve',
-        'pretty_version' => 'v4.2.21',
-        'version' => '4.2.21.0',
-        'reference' => '1dfd9c306598a4a5c1c98d8ad94c522618eca920',
+        'pretty_version' => 'v4.2.22',
+        'version' => '4.2.22.0',
+        'reference' => 'b7529d390a88345b65d8443767e65e2769820b76',
         'type' => 'wordpress-theme',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'codeinwp/neve' => array(
-            'pretty_version' => 'v4.2.21',
-            'version' => '4.2.21.0',
-            'reference' => '1dfd9c306598a4a5c1c98d8ad94c522618eca920',
+            'pretty_version' => 'v4.2.22',
+            'version' => '4.2.22.0',
+            'reference' => 'b7529d390a88345b65d8443767e65e2769820b76',
             'type' => 'wordpress-theme',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

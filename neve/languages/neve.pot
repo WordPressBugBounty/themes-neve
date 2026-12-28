@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: friends@themeisle.com\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-11T11:12:16+00:00\n"
+"POT-Creation-Date: 2026-12-28T11:33:53+00:00\n"
 "Project-Id-Version: Neve\n"
 "Report-Msgid-Bugs-To: https://github.com/Codeinwp/neve/issues\n"
 "X-Domain: neve\n"
@@ -126,25 +126,25 @@ msgstr ""
 msgid "plugin"
 msgstr ""
 
-#: neve/globals/utilities.php:239
+#: neve/globals/utilities.php:235
 #: neve/header-footer-grid/Core/Components/Nav.php:326
 #: neve/header-footer-grid/Core/Components/Utility/SearchIconButton.php:95
 #: neve/inc/compatibility/fse.php:49
 #: neve/inc/views/header.php:137
 #: neve/searchform.php:19
+#: neve/assets/apps/customizer-controls/build/0202ae1154a9a8e788a1.js:1
 #: neve/assets/apps/customizer-controls/build/7e5613fb2e01e74b5136.js:1
-#: neve/assets/apps/customizer-controls/build/c8e135098e958bb39090.js:1
 #: neve/assets/apps/customizer-controls/build/controls.js:5
 msgid "Search"
 msgstr ""
 
-#: neve/globals/utilities.php:488
+#: neve/globals/utilities.php:515
 #: neve/inc/customizer/options/upsells.php:415
 #: neve/assets/apps/customizer-controls/build/controls.js:5
 msgid "Learn More"
 msgstr ""
 
-#: neve/globals/utilities.php:491
+#: neve/globals/utilities.php:518
 #: neve/header-footer-grid/Core/Builder/Footer.php:53
 #: neve/header-footer-grid/Core/Builder/Header.php:71
 #: neve/header-footer-grid/Core/Components/Button.php:166
@@ -159,17 +159,17 @@ msgid "(opens in a new tab)"
 msgstr ""
 
 #. translators: name of the color pallet.
-#: neve/globals/utilities.php:518
+#: neve/globals/utilities.php:545
 #: neve/inc/compatibility/starter-content/theme-mods.php:512
 msgid "Base"
 msgstr ""
 
-#: neve/globals/utilities.php:538
+#: neve/globals/utilities.php:565
 #: neve/inc/compatibility/starter-content/theme-mods.php:529
 msgid "Dark Mode"
 msgstr ""
 
-#: neve/globals/utilities.php:767
+#: neve/globals/utilities.php:794
 #: neve/header-footer-grid/Core/Magic_Tags.php:664
 #: neve/inc/compatibility/starter-content/theme-mods.php:811
 #: neve/inc/customizer/options/layout_blog.php:665
@@ -178,7 +178,7 @@ msgstr ""
 msgid "Author"
 msgstr ""
 
-#: neve/globals/utilities.php:768
+#: neve/globals/utilities.php:795
 #: neve/inc/compatibility/starter-content/theme-mods.php:811
 #: neve/inc/customizer/options/layout_blog.php:666
 #: neve/inc/customizer/options/layout_single_post.php:585
@@ -188,7 +188,7 @@ msgstr ""
 msgid "Category"
 msgstr ""
 
-#: neve/globals/utilities.php:769
+#: neve/globals/utilities.php:796
 #: neve/inc/admin/hooks_upsells.php:519
 #: neve/inc/admin/hooks_upsells.php:540
 #: neve/inc/compatibility/starter-content/theme-mods.php:811
@@ -198,7 +198,7 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
-#: neve/globals/utilities.php:770
+#: neve/globals/utilities.php:797
 #: neve/inc/compatibility/starter-content/theme-mods.php:811
 #: neve/inc/customizer/options/layout_blog.php:668
 #: neve/inc/customizer/options/layout_single_post.php:392
@@ -952,6 +952,7 @@ msgstr ""
 
 #: neve/header-footer-grid/Core/Components/PaletteSwitch.php:407
 #: neve/header-footer-grid/Core/Components/PaletteSwitch.php:408
+#: neve/assets/apps/customizer-controls/build/controls.js:5
 msgid "Select icon"
 msgstr ""
 
@@ -1272,58 +1273,12 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#. translators: %s: input field name
-#: neve/inc/abilities/abstract_ability.php:186
-#: neve/inc/abilities/builder_configure.php:202
-#: neve/inc/abilities/display_fields.php:413
-#: neve/inc/abilities/site_set_theme_mod.php:165
-#: neve/inc/abilities/site_set_theme_mod.php:175
-#: neve/inc/abilities/site_set_theme_mod.php:188
-#, php-format
-msgid "Invalid value for \"%s\"."
-msgstr ""
-
-#: neve/inc/abilities/abstract_ability.php:206
-#: neve/inc/admin/dashboard/main.php:205
-#: neve/inc/admin/dashboard/main.php:610
-#: neve/assets/apps/dashboard/build/dashboard.js:2
-msgid "Upgrade"
-msgstr ""
-
-#. translators: %s: input field name
-#: neve/inc/abilities/abstract_ability.php:434
-#: neve/inc/abilities/display_fields.php:371
-#: neve/inc/abilities/display_fields.php:463
-#: neve/inc/abilities/page_layout_update.php:261
-#, php-format
-msgid "The \"%s\" field requires Neve Pro."
-msgstr ""
-
 #: neve/inc/abilities/appearance_apply_preset.php:91
 msgid "Apply appearance preset"
 msgstr ""
 
 #: neve/inc/abilities/appearance_apply_preset.php:98
 msgid "Apply a font pairing and/or header layout preset. Replaces the affected settings instead of merging."
-msgstr ""
-
-#: neve/inc/abilities/appearance_apply_preset.php:174
-#: neve/inc/abilities/appearance_update.php:332
-#: neve/inc/abilities/site_set_performance.php:152
-msgid "No recognized settings were provided."
-msgstr ""
-
-#: neve/inc/abilities/appearance_apply_preset.php:191
-#: neve/inc/abilities/footer_configure.php:162
-#: neve/inc/abilities/header_configure.php:165
-#: neve/inc/abilities/header_list_components.php:111
-msgid "The header/footer builder is not available."
-msgstr ""
-
-#: neve/inc/abilities/appearance_apply_preset.php:200
-#: neve/inc/abilities/appearance_apply_preset.php:209
-#: neve/inc/abilities/appearance_apply_preset.php:228
-msgid "No header presets found."
 msgstr ""
 
 #: neve/inc/abilities/appearance_update.php:73
@@ -1334,52 +1289,6 @@ msgstr ""
 msgid "Partial update of the global look: colors, typography, layout, buttons, site identity, and blog, single post and shop display settings. Only the keys you send are changed."
 msgstr ""
 
-#: neve/inc/abilities/appearance_update.php:294
-#: neve/inc/abilities/page_layout_update.php:215
-#: neve/inc/customizer/loader.php:359
-msgid "You do not have permission to perform this action."
-msgstr ""
-
-#. translators: %s: palette name
-#: neve/inc/abilities/appearance_update.php:377
-#, php-format
-msgid "Palette \"%s\" does not exist; active palette unchanged."
-msgstr ""
-
-#. translators: %s: active palette name
-#: neve/inc/abilities/appearance_update.php:391
-#, php-format
-msgid "Palette \"%s\" has no editable colors; colors unchanged."
-msgstr ""
-
-#. translators: %s: color key
-#: neve/inc/abilities/appearance_update.php:402
-#, php-format
-msgid "Skipped \"%s\": palette entries must be 6-digit hex colors."
-msgstr ""
-
-#. translators: 1: input field path, e.g. buttons.primary.background, 2: example CSS variable
-#: neve/inc/abilities/appearance_update.php:559
-#, php-format
-msgid "Skipped \"%1$s\": use a CSS color or a Neve palette var like %2$s."
-msgstr ""
-
-#. translators: %s: input field name
-#: neve/inc/abilities/appearance_update.php:590
-#, php-format
-msgid "%s does not reference an existing media item; logo unchanged."
-msgstr ""
-
-#: neve/inc/abilities/display_fields.php:360
-msgid "The shop settings require WooCommerce to be active."
-msgstr ""
-
-#. translators: %s: input field name
-#: neve/inc/abilities/display_fields.php:379
-#, php-format
-msgid "Unknown field \"%s\"."
-msgstr ""
-
 #: neve/inc/abilities/footer_configure.php:33
 msgid "Configure footer"
 msgstr ""
@@ -1387,19 +1296,6 @@ msgstr ""
 #. translators: Keep "header-list-components" and "builder=footer" untranslated; they are an ability name and a parameter.
 #: neve/inc/abilities/footer_configure.php:41
 msgid "Place or remove footer components, style rows and edit the copyright (Pro). Get component ids from header-list-components (builder=footer)."
-msgstr ""
-
-#. translators: %s: component id
-#: neve/inc/abilities/footer_configure.php:187
-#: neve/inc/abilities/header_configure.php:193
-#, php-format
-msgid "Unknown component \"%s\"; skipped."
-msgstr ""
-
-#. translators: %s: component id
-#: neve/inc/abilities/footer_configure.php:222
-#, php-format
-msgid "Copyright saved, but it won't show until %s is placed in a footer row."
 msgstr ""
 
 #: neve/inc/abilities/header_configure.php:32
@@ -1430,14 +1326,6 @@ msgstr ""
 
 #: neve/inc/abilities/page_layout_update.php:68
 msgid "Read or edit the Neve layout settings of a post, page or product: container, sidebar, content width, title alignment and hidden elements."
-msgstr ""
-
-#: neve/inc/abilities/page_layout_update.php:211
-msgid "The post does not exist."
-msgstr ""
-
-#: neve/inc/abilities/page_layout_update.php:219
-msgid "Neve page settings are not available for this post type."
 msgstr ""
 
 #: neve/inc/abilities/site_get_state.php:49
@@ -1497,6 +1385,12 @@ msgstr ""
 
 #: neve/inc/admin/dashboard/main.php:162
 msgid "Community Forum"
+msgstr ""
+
+#: neve/inc/admin/dashboard/main.php:205
+#: neve/inc/admin/dashboard/main.php:610
+#: neve/assets/apps/dashboard/build/dashboard.js:2
+msgid "Upgrade"
 msgstr ""
 
 #. translators: %s - Theme name
@@ -2701,6 +2595,10 @@ msgstr ""
 
 #: neve/inc/customizer/loader.php:351
 msgid "Invalid security token."
+msgstr ""
+
+#: neve/inc/customizer/loader.php:359
+msgid "You do not have permission to perform this action."
 msgstr ""
 
 #: neve/inc/customizer/options/base_layout_single.php:137
